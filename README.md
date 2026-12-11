@@ -1,7 +1,9 @@
 ### Hi, I'm Oleksandr 👋
 
-I build tools for running LLMs locally, on hardware you own. Most of that work happens in
-**[einfachllm](https://github.com/einfachllm)**.
+Freelance software engineer with 15+ years in the industry.
+
+I build open-source AI & agent gateways: secure and fast, for agent workflows in the enterprise.
+That work lives in **[einfachllm](https://github.com/einfachllm)**.
 
 ### What I'm building
 
