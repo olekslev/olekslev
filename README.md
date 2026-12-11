@@ -1,6 +1,6 @@
 ### Hi, I'm Oleksandr 👋
 
-Freelance software engineer with 15+ years in the industry.
+Software engineer with 15+ years in the industry.
 
 I build open-source AI & agent gateways: secure and fast, for agent workflows in the enterprise.
 That work lives in **[einfachllm](https://github.com/einfachllm)**.
